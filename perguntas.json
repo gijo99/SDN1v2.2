@@ -1,0 +1,1121 @@
+[
+  {
+    "q": "Qual palavra é formada pelas sílabas CA + SA?",
+    "a": ["Cama", "Casa", "Cana", "Cara"],
+    "c": 1
+  },
+  {
+    "q": "Qual palavra é formada pelas sílabas BO + LA?",
+    "a": ["Bola", "Bela", "Bala", "Cola"],
+    "c": 0
+  },
+  {
+    "q": "Qual palavra é formada pelas sílabas PA + TO?",
+    "a": ["Pato", "Pote", "Papo", "Pata"],
+    "c": 0
+  },
+  {
+    "q": "Qual palavra é formada pelas sílabas MA + MÃE?",
+    "a": ["Maçã", "Mamãe", "Maio", "Mãe"],
+    "c": 1
+  },
+  {
+    "q": "Qual palavra é formada pelas sílabas PI + PA?",
+    "a": ["Pipa", "Pila", "Pato", "Papo"],
+    "c": 0
+  },
+  {
+    "q": "Qual palavra é formada pelas sílabas GA + TO?",
+    "a": ["Gato", "Galo", "Goma", "Gota"],
+    "c": 0
+  },
+  {
+    "q": "Qual palavra é formada pelas sílabas ME + SA?",
+    "a": ["Mela", "Mesa", "Mola", "Muda"],
+    "c": 1
+  },
+  {
+    "q": "Qual palavra é formada pelas sílabas CA + BO?",
+    "a": ["Cabo", "Cubo", "Cebo", "Cano"],
+    "c": 0
+  },
+  {
+    "q": "Qual palavra é formada pelas sílabas SO + FÁ?",
+    "a": ["Sopa", "Sofá", "Solo", "Selo"],
+    "c": 1
+  },
+  {
+    "q": "Qual palavra é formada pelas sílabas TI + JO + LO?",
+    "a": ["Tiro", "Tico", "Tijolo", "Tido"],
+    "c": 2
+  },
+  {
+    "q": "Qual palavra é formada por BO + NE + CO?",
+    "a": ["Boné", "Boneco", "Bonito", "Boleto"],
+    "c": 1
+  },
+  {
+    "q": "Qual palavra é formada por PA + PAI?",
+    "a": ["Papagaio", "Papai", "Papel", "Pato"],
+    "c": 1
+  },
+  {
+    "q": "Qual palavra é formada por GI + RA + FA?",
+    "a": ["Girafa", "Girando", "Gelado", "Geleia"],
+    "c": 0
+  },
+  {
+    "q": "Qual palavra é formada por MA + CA + CO?",
+    "a": ["Macaco", "Mascote", "Macarrão", "Maluco"],
+    "c": 0
+  },
+  {
+    "q": "Qual palavra é formada por BA + TA + TA?",
+    "a": ["Batata", "Balada", "Bacana", "Banana"],
+    "c": 0
+  },
+  {
+    "q": "Qual palavra é formada por GA + RO + TA?",
+    "a": ["Galopa", "Galinha", "Galeto", "Garota"],
+    "c": 3
+  },
+  {
+    "q": "Qual palavra é formada por CA + DEI + RA?",
+    "a": ["Cadeira", "Caderno", "Cabide", "Camada"],
+    "c": 0
+  },
+  {
+    "q": "Qual palavra é formada por A + NI + MAL?",
+    "a": ["Anel", "Animal", "Aninho", "Anual"],
+    "c": 1
+  },
+  {
+    "q": "Qual palavra é formada por PE + DRA?",
+    "a": ["Pedra", "Pedal", "Pedir", "Pepino"],
+    "c": 0
+  },
+  {
+    "q": "Qual palavra é formada por LÁ + PIS?",
+    "a": ["Lápis", "Latas", "Lapela", "Laranja"],
+    "c": 0
+  },
+  {
+    "q": "Qual palavra é formada por PA + RA + LE + LO?",
+    "a": ["Paralelepípedo", "Paralelo", "Parafuso", "Parceria"],
+    "c": 1
+  },
+  {
+    "q": "Qual palavra é formada por GO + RI + LA?",
+    "a": ["Golfinhos", "Gorila", "Goiaba", "Garotos"],
+    "c": 1
+  },
+  {
+    "q": "Qual palavra é formada por TE + LE + FO + NE?",
+    "a": ["Televisão", "Telefone", "Tempero", "Território"],
+    "c": 1
+  },
+  {
+    "q": "Qual palavra é formada por JA + NE + LA?",
+    "a": ["Janela", "Janelas", "Jangada", "Jabutis"],
+    "c": 0
+  },
+  {
+    "q": "Qual palavra é formada por MA + RA + VI + LHA?",
+    "a": ["Maratona", "Maravilha", "Maracujá", "Mariposa"],
+    "c": 1
+  },
+  {
+    "q": "Qual palavra é formada por PA + PA + GA + IO?",
+    "a": ["Papagaio", "Palhaço", "Padeiro", "Pano de prato"],
+    "c": 0
+  },
+  {
+    "q": "Qual palavra é formada por CO + E + LHI + NHO?",
+    "a": ["Coelho", "Coelhinho", "Colher", "Colina"],
+    "c": 1
+  },
+  {
+    "q": "Qual palavra é formada por A + BA + CA + TE?",
+    "a": ["Abacate", "Abaixar", "Abacaxi", "Abafar"],
+    "c": 0
+  },
+  {
+    "q": "Qual palavra é formada por HE + LI + COP + TE + RO?",
+    "a": ["Heliponto", "Helicóptero", "Helicoide", "Herdeiro"],
+    "c": 1
+  },
+  {
+    "q": "Qual palavra é formada por BI + CI + CLE + TA?",
+    "a": ["Bicicleta", "Biquíni", "Bizarrice", "Biblioteca"],
+    "c": 0
+  },
+  {
+    "q": "No número 12, quantas dezenas e quantas unidades há?",
+    "a": ["1 dezena e 1 unidade", "1 dezena e 2 unidades", "2 dezenas e 1 unidade", "2 dezenas e 2 unidades"],
+    "c": 1
+  },
+  {
+    "q": "No número 18, quantas dezenas e quantas unidades há?",
+    "a": ["1 dezena e 8 unidades", "8 dezenas e 1 unidade", "1 dezena e 6 unidades", "1 dezena e 5 unidades"],
+    "c": 0
+  },
+  {
+    "q": "No número 23, quantas dezenas e quantas unidades há?",
+    "a": ["2 dezenas e 2 unidades", "3 dezenas e 2 unidades", "2 dezenas e 3 unidades", "3 dezenas e 3 unidades"],
+    "c": 2
+  },
+  {
+    "q": "No número 27, quantas dezenas e quantas unidades há?",
+    "a": ["2 dezenas e 5 unidades", "2 dezenas e 7 unidades", "7 dezenas e 2 unidades", "3 dezenas e 7 unidades"],
+    "c": 1
+  },
+  {
+    "q": "No número 31, quantas dezenas e quantas unidades há?",
+    "a": ["3 dezenas e 1 unidade", "1 dezena e 3 unidades", "3 dezenas e 2 unidades", "1 dezena e 1 unidade"],
+    "c": 0
+  },
+  {
+    "q": "No número 35, quantas dezenas e quantas unidades há?",
+    "a": ["3 dezenas e 4 unidades", "3 dezenas e 5 unidades", "5 dezenas e 3 unidades", "4 dezenas e 5 unidades"],
+    "c": 1
+  },
+  {
+    "q": "No número 42, quantas dezenas e quantas unidades há?",
+    "a": ["4 dezenas e 1 unidade", "4 dezenas e 2 unidades", "2 dezenas e 4 unidades", "1 dezena e 4 unidades"],
+    "c": 1
+  },
+  {
+    "q": "No número 49, quantas dezenas e quantas unidades há?",
+    "a": ["4 dezenas e 9 unidades", "9 dezenas e 4 unidades", "3 dezenas e 9 unidades", "4 dezenas e 4 unidades"],
+    "c": 0
+  },
+  {
+    "q": "No número 14, quantas dezenas e quantas unidades há?",
+    "a": ["1 dezena e 4 unidades", "4 dezenas e 1 unidade", "1 dezena e 3 unidades", "1 dezena e 5 unidades"],
+    "c": 0
+  },
+  {
+    "q": "No número 19, quantas dezenas e quantas unidades há?",
+    "a": ["9 dezenas e 1 unidade", "1 dezena e 0 unidades", "1 dezena e 9 unidades", "1 dezena e 8 unidades"],
+    "c": 2
+  },
+  {
+    "q": "No número 21, quantas dezenas e quantas unidades há?",
+    "a": ["2 dezenas e 1 unidade", "1 dezena e 2 unidades", "2 dezenas e 2 unidades", "2 dezenas e 0 unidades"],
+    "c": 0
+  },
+  {
+    "q": "No número 26, quantas dezenas e quantas unidades há?",
+    "a": ["2 dezenas e 4 unidades", "2 dezenas e 8 unidades", "2 dezenas e 6 unidades", "6 dezenas e 2 unidades"],
+    "c": 2
+  },
+  {
+    "q": "No número 33, quantas dezenas e quantas unidades há?",
+    "a": ["3 dezenas e 1 unidade", "3 dezenas e 3 unidades", "1 dezena e 3 unidades", "3 dezenas e 2 unidades"],
+    "c": 1
+  },
+  {
+    "q": "No número 38, quantas dezenas e quantas unidades há?",
+    "a": ["3 dezenas e 8 unidades", "8 dezenas e 3 unidades", "3 dezenas e 6 unidades", "4 dezenas e 8 unidades"],
+    "c": 0
+  },
+  {
+    "q": "No número 41, quantas dezenas e quantas unidades há?",
+    "a": ["1 dezena e 4 unidades", "4 dezenas e 1 unidade", "4 dezenas e 2 unidades", "4 dezenas e 0 unidades"],
+    "c": 1
+  },
+  {
+    "q": "No número 46, quantas dezenas e quantas unidades há?",
+    "a": ["4 dezenas e 6 unidades", "6 dezenas e 4 unidades", "4 dezenas e 4 unidades", "4 dezenas e 1 unidade"],
+    "c": 0
+  },
+  {
+    "q": "No número 28, quantas dezenas e quantas unidades há?",
+    "a": ["2 dezenas e 6 unidades", "2 dezenas e 8 unidades", "8 dezenas e 2 unidades", "2 dezenas e 1 unidade"],
+    "c": 1
+  },
+  {
+    "q": "No número 32, quantas dezenas e quantas unidades há?",
+    "a": ["3 dezenas e 0 unidades", "3 dezenas e 2 unidades", "2 dezenas e 3 unidades", "3 dezenas e 1 unidade"],
+    "c": 1
+  },
+  {
+    "q": "No número 47, quantas dezenas e quantas unidades há?",
+    "a": ["4 dezenas e 7 unidades", "7 dezenas e 4 unidades", "4 dezenas e 0 unidades", "3 dezenas e 7 unidades"],
+    "c": 0
+  },
+  {
+    "q": "No número 15, quantas dezenas e quantas unidades há?",
+    "a": ["1 dezena e 3 unidades", "1 dezena e 5 unidades", "1 dezena e 4 unidades", "5 dezenas e 1 unidade"],
+    "c": 1
+  },
+  {
+    "q": "Quanto é 2 + 4?",
+    "a": ["5", "6", "8", "4"],
+    "c": 1
+  },
+  {
+    "q": "Quanto é 5 + 5?",
+    "a": ["10", "8", "12", "6"],
+    "c": 0
+  },
+  {
+    "q": "Quanto é 6 + 2?",
+    "a": ["9", "10", "7", "8"],
+    "c": 3
+  },
+  {
+    "q": "Quanto é 4 + 4?",
+    "a": ["6", "10", "8", "12"],
+    "c": 2
+  },
+  {
+    "q": "Quanto é 10 + 5?",
+    "a": ["20", "12", "16", "15"],
+    "c": 3
+  },
+  {
+    "q": "Quanto é 8 + 2?",
+    "a": ["11", "12", "10", "9"],
+    "c": 2
+  },
+  {
+    "q": "Quanto é 6 + 6?",
+    "a": ["10", "12", "14", "8"],
+    "c": 1
+  },
+  {
+    "q": "Quanto é 5 + 2?",
+    "a": ["6", "8", "7", "9"],
+    "c": 2
+  },
+  {
+    "q": "Quanto é 4 + 6?",
+    "a": ["9", "10", "12", "8"],
+    "c": 1
+  },
+  {
+    "q": "Quanto é 5 + 10?",
+    "a": ["14", "10", "12", "15"],
+    "c": 3
+  },
+  {
+    "q": "Quanto é 2 + 8?",
+    "a": ["9", "10", "12", "8"],
+    "c": 1
+  },
+  {
+    "q": "Quanto é 10 + 2?",
+    "a": ["11", "12", "14", "8"],
+    "c": 1
+  },
+  {
+    "q": "Quanto é 6 + 4?",
+    "a": ["8", "9", "10", "12"],
+    "c": 2
+  },
+  {
+    "q": "Quanto é 5 + 3?",
+    "a": ["7", "10", "8", "6"],
+    "c": 2
+  },
+  {
+    "q": "Quanto é 4 + 10?",
+    "a": ["14", "13", "15", "12"],
+    "c": 0
+  },
+  {
+    "q": "Quanto é 8 + 4?",
+    "a": ["13", "10", "12", "11"],
+    "c": 2
+  },
+  {
+    "q": "Quanto é 2 + 10?",
+    "a": ["11", "12", "10", "13"],
+    "c": 1
+  },
+  {
+    "q": "Quanto é 5 + 4?",
+    "a": ["7", "10", "9", "8"],
+    "c": 2
+  },
+  {
+    "q": "Quanto é 6 + 8?",
+    "a": ["12", "13", "14", "15"],
+    "c": 2
+  },
+  {
+    "q": "Quanto é 10 + 8?",
+    "a": ["18", "20", "15", "16"],
+    "c": 0
+  },
+  {
+    "q": "Quanto é 3 + 4?",
+    "a": ["6", "7", "5", "8"],
+    "c": 1
+  },
+  {
+    "q": "Quanto é 1 + 6?",
+    "a": ["5", "6", "7", "8"],
+    "c": 2
+  },
+  {
+    "q": "Quanto é 3 + 5?",
+    "a": ["8", "7", "6", "9"],
+    "c": 0
+  },
+  {
+    "q": "Quanto é 7 + 2?",
+    "a": ["10", "8", "9", "7"],
+    "c": 2
+  },
+  {
+    "q": "Quanto é 1 + 4?",
+    "a": ["6", "4", "5", "3"],
+    "c": 2
+  },
+  {
+    "q": "Quanto é 3 + 3?",
+    "a": ["5", "7", "6", "4"],
+    "c": 2
+  },
+  {
+    "q": "Quanto é 4 + 3?",
+    "a": ["7", "6", "8", "9"],
+    "c": 0
+  },
+  {
+    "q": "Quanto é 2 + 7?",
+    "a": ["8", "10", "9", "7"],
+    "c": 2
+  },
+  {
+    "q": "Quanto é 1 + 8?",
+    "a": ["9", "10", "8", "7"],
+    "c": 0
+  },
+  {
+    "q": "Quanto é 3 + 6?",
+    "a": ["10", "8", "9", "7"],
+    "c": 2
+  },
+  {
+    "q": "Quanto é 15 + 10?",
+    "a": ["20", "25", "30", "35"],
+    "c": 1
+  },
+  {
+    "q": "Quanto é 20 + 15?",
+    "a": ["30", "35", "25", "40"],
+    "c": 1
+  },
+  {
+    "q": "Quanto é 5 + 25?",
+    "a": ["20", "25", "30", "35"],
+    "c": 2
+  },
+  {
+    "q": "Quanto é 30 + 10?",
+    "a": ["35", "40", "45", "50"],
+    "c": 1
+  },
+  {
+    "q": "Quanto é 25 + 20?",
+    "a": ["45", "40", "35", "50"],
+    "c": 0
+  },
+  {
+    "q": "Quanto é 10 + 35?",
+    "a": ["40", "45", "50", "55"],
+    "c": 1
+  },
+  {
+    "q": "Quanto é 5 + 40?",
+    "a": ["50", "45", "40", "35"],
+    "c": 1
+  },
+  {
+    "q": "Quanto é 15 + 25?",
+    "a": ["35", "40", "45", "30"],
+    "c": 1
+  },
+  {
+    "q": "Quanto é 20 + 20?",
+    "a": ["30", "35", "40", "45"],
+    "c": 2
+  },
+  {
+    "q": "Quanto é 10 + 15?",
+    "a": ["20", "25", "30", "35"],
+    "c": 1
+  },
+  {
+    "q": "Quanto é 12 + 12?",
+    "a": ["20", "22", "24", "26"],
+    "c": 2
+  },
+  {
+    "q": "Quanto é 14 + 6?",
+    "a": ["18", "20", "22", "16"],
+    "c": 1
+  },
+  {
+    "q": "Quanto é 13 + 7?",
+    "a": ["18", "19", "20", "21"],
+    "c": 1
+  },
+  {
+    "q": "Quanto é 16 + 4?",
+    "a": ["18", "20", "22", "24"],
+    "c": 1
+  },
+  {
+    "q": "Quanto é 11 + 9?",
+    "a": ["18", "19", "20", "21"],
+    "c": 2
+  },
+  {
+    "q": "Quanto é 17 + 3?",
+    "a": ["18", "19", "20", "21"],
+    "c": 2
+  },
+  {
+    "q": "Quanto é 18 + 2?",
+    "a": ["18", "20", "22", "24"],
+    "c": 1
+  },
+  {
+    "q": "Quanto é 9 + 9?",
+    "a": ["16", "17", "18", "19"],
+    "c": 2
+  },
+  {
+    "q": "Quanto é 7 + 7?",
+    "a": ["12", "13", "14", "15"],
+    "c": 2
+  },
+  {
+    "q": "Quanto é 8 + 5?",
+    "a": ["12", "13", "14", "15"],
+    "c": 1
+  },
+  {
+    "q": "Quanto é 9 + 4?",
+    "a": ["12", "13", "14", "15"],
+    "c": 1
+  },
+  {
+    "q": "Quanto é 3 + 9?",
+    "a": ["11", "12", "13", "14"],
+    "c": 1
+  },
+  {
+    "q": "Quanto é 4 + 9?",
+    "a": ["12", "13", "14", "15"],
+    "c": 1
+  },
+  {
+    "q": "Quanto é 6 + 9?",
+    "a": ["13", "14", "15", "16"],
+    "c": 2
+  },
+  {
+    "q": "Quanto é 5 + 9?",
+    "a": ["13", "14", "15", "16"],
+    "c": 1
+  },
+  {
+    "q": "Quanto é 12 + 5?",
+    "a": ["15", "16", "17", "18"],
+    "c": 2
+  },
+  {
+    "q": "Quanto é 14 + 4?",
+    "a": ["16", "17", "18", "19"],
+    "c": 2
+  },
+  {
+    "q": "Quanto é 8 + 8?",
+    "a": ["14", "15", "16", "18"],
+    "c": 2
+  },
+  {
+    "q": "Quanto é 6 + 7?",
+    "a": ["11", "12", "13", "14"],
+    "c": 2
+  },
+  {
+    "q": "Quanto é 7 + 8?",
+    "a": ["12", "13", "14", "15"],
+    "c": 3
+  },
+  {
+    "q": "Quanto é 6 + 5?",
+    "a": ["10", "11", "12", "13"],
+    "c": 1
+  },
+  {
+    "q": "Quanto é 11 + 4?",
+    "a": ["13", "14", "15", "16"],
+    "c": 2
+  },
+  {
+    "q": "Quanto é 12 + 3?",
+    "a": ["13", "14", "15", "16"],
+    "c": 2
+  },
+  {
+    "q": "Quanto é 13 + 2?",
+    "a": ["14", "15", "16", "17"],
+    "c": 1
+  },
+  {
+    "q": "Quanto é 9 + 3?",
+    "a": ["11", "12", "13", "14"],
+    "c": 1
+  },
+  {
+    "q": "Quanto é 15 + 5?",
+    "a": ["18", "19", "20", "21"],
+    "c": 2
+  },
+  {
+    "q": "Quanto é 16 + 6?",
+    "a": ["20", "21", "22", "23"],
+    "c": 2
+  },
+  {
+    "q": "Quanto é 19 + 1?",
+    "a": ["18", "19", "20", "21"],
+    "c": 2
+  },
+  {
+    "q": "Quanto é 17 + 2?",
+    "a": ["18", "19", "20", "21"],
+    "c": 1
+  },
+  {
+    "q": "Quanto é 14 + 7?",
+    "a": ["20", "21", "22", "23"],
+    "c": 1
+  },
+  {
+    "q": "Quanto é 13 + 6?",
+    "a": ["17", "18", "19", "20"],
+    "c": 2
+  },
+  {
+    "q": "Quanto é 12 + 8?",
+    "a": ["18", "19", "20", "21"],
+    "c": 2
+  },
+  {
+    "q": "Quanto é 11 + 7?",
+    "a": ["17", "18", "19", "20"],
+    "c": 1
+  },
+  {
+    "q": "Quanto é 10 + 9?",
+    "a": ["18", "19", "20", "21"],
+    "c": 1
+  },
+  {
+    "q": "Quanto é 8 + 9?",
+    "a": ["15", "16", "17", "18"],
+    "c": 2
+  },
+  {
+    "q": "Quanto é 7 + 9?",
+    "a": ["14", "15", "16", "17"],
+    "c": 3
+  },
+  {
+    "q": "Quanto é 6 + 8?",
+    "a": ["12", "13", "14", "15"],
+    "c": 2
+  },
+  {
+    "q": "Quanto é 4 + 7?",
+    "a": ["9", "10", "11", "12"],
+    "c": 2
+  },
+  {
+    "q": "Quanto é 5 + 6?",
+    "a": ["9", "10", "11", "12"],
+    "c": 2
+  },
+  {
+    "q": "Quanto é 3 + 8?",
+    "a": ["9", "10", "11", "12"],
+    "c": 2
+  },
+  {
+    "q": "Quanto é 2 + 9?",
+    "a": ["9", "10", "11", "12"],
+    "c": 2
+  },
+  {
+    "q": "Quanto é 1 + 7?",
+    "a": ["7", "8", "9", "10"],
+    "c": 1
+  },
+  {
+    "q": "Quanto é 1 + 9?",
+    "a": ["9", "10", "11", "12"],
+    "c": 1
+  },
+  {
+    "q": "Quanto é 2 + 6?",
+    "a": ["6", "7", "8", "9"],
+    "c": 2
+  },
+  {
+    "q": "Quanto é 3 + 7?",
+    "a": ["9", "10", "11", "12"],
+    "c": 0
+  },
+  {
+    "q": "Quanto é 4 + 8?",
+    "a": ["11", "12", "13", "14"],
+    "c": 1
+  },
+  {
+    "q": "Quanto é 5 + 8?",
+    "a": ["12", "13", "14", "15"],
+    "c": 1
+  },
+  {
+    "q": "Quanto é 6 + 3?",
+    "a": ["8", "9", "10", "11"],
+    "c": 1
+  },
+  {
+    "q": "Quanto é 7 + 4?",
+    "a": ["10", "11", "12", "13"],
+    "c": 1
+  },
+  {
+    "q": "How do we say 'cachorro' in english?",
+    "a": ["Dog", "Lion", "Shark", "Eagle"],
+    "c": 0
+  },
+  {
+    "q": "Which animal can fly?",
+    "a": ["Fish", "Bird", "Cat", "Snake"],
+    "c": 1
+  },
+  {
+    "q": "What do we wear when it's cold?",
+    "a": ["T-shirt", "Coat", "Shorts", "Flip-flops"],
+    "c": 1
+  },
+  {
+    "q": "Which one is a fruit?",
+    "a": ["Carrot", "Banana", "Potato", "Onion"],
+    "c": 1
+  },
+  {
+    "q": "Which animal lives in the water?",
+    "a": ["Dog", "Horse", "Fish", "Monkey"],
+    "c": 2
+  },
+  {
+    "q": "What do we use on our feet?",
+    "a": ["Gloves", "Sneakers", "Cap", "Scarf"],
+    "c": 1
+  },
+  {
+    "q": "How do we say 'azul' in english?",
+    "a": ["Blue", "Pink", "Green", "Black"],
+    "c": 0
+  },
+  {
+    "q": "Which one is a school supply?",
+    "a": ["Ball", "Pencil", "Spoon", "Shoe"],
+    "c": 1
+  },
+  {
+    "q": "How do we say 'livro' in english?",
+    "a": ["Book", "Doll", "Rice", "Hat"],
+    "c": 0
+  },
+  {
+    "q": "Which one is a body part?",
+    "a": ["Table", "Apple", "Arm", "Cloud"],
+    "c": 2
+  },
+  {
+    "q": "Which animal is big?",
+    "a": ["Elephant", "Ant", "Frog", "Bee"],
+    "c": 0
+  },
+  {
+    "q": "Which animal is small?",
+    "a": ["Giraffe", "Whale", "Rat", "Horse"],
+    "c": 2
+  },
+  {
+    "q": "Which one do we eat?",
+    "a": ["Rock", "Paper", "Bread", "Plastic"],
+    "c": 2
+  },
+  {
+    "q": "Which one is a drink?",
+    "a": ["Juice", "Shoe", "Pencil", "Leaf"],
+    "c": 0
+  },
+  {
+    "q": "Which one is a place?",
+    "a": ["School", "Orange", "Banana", "Dog"],
+    "c": 0
+  },
+  {
+    "q": "Which one is a school supply?",
+    "a": ["Marker", "Apple", "Shoe", "Bird"],
+    "c": 0
+  },
+  {
+    "q": "Which one do we wear on the head?",
+    "a": ["Cap", "Sneakers", "Gloves", "Shorts"],
+    "c": 0
+  },
+  {
+    "q": "How do we say 'Leite' in english?",
+    "a": ["Ice cream", "Fire", "Juice", "Milk"],
+    "c": 3
+  },
+  {
+    "q": "How do we say 'Sol' in english?",
+    "a": ["Sun", "Tea", "Ice", "Soup"],
+    "c": 0
+  },
+  {
+    "q": "How do we say 'Carro' in english?",
+    "a": ["Car", "Spoon", "Sofa", "Shirt"],
+    "c": 0
+  },
+  {
+    "q": "How do we say 'água' in english?",
+    "a": ["Box", "Cup", "Water", "Phone"],
+    "c": 2
+  },
+  {
+    "q": "How do we say 'círculo' in english?",
+    "a": ["Ball", "Book", "Circle", "Door"],
+    "c": 2
+  },
+  {
+    "q": "How do we say 'professor' in english?",
+    "a": ["Teacher", "Banana", "Table", "Spoon"],
+    "c": 0
+  },
+  {
+    "q": "How do we say 'mãe' in english?",
+    "a": ["Mother", "Plate", "Shoe", "Tree"],
+    "c": 0
+  },
+  {
+    "q": "Which one is a season?",
+    "a": ["Winter", "Pencil", "Dog", "Milk"],
+    "c": 0
+  },
+  {
+    "q": "Which one is a day of the week?",
+    "a": ["Sunday", "Apple", "Cat", "Cup"],
+    "c": 0
+  },
+  {
+    "q": "Which one is a month?",
+    "a": ["January", "Banana", "Shoe", "Plate"],
+    "c": 0
+  },
+  {
+    "q": "Which one is a piece of clothing?",
+    "a": ["Jeans", "Fork", "Car", "Cloud"],
+    "c": 0
+  },
+  {
+    "q": "Which one do we wear on our feet?",
+    "a": ["Sandals", "Hat", "Shirt", "Glasses"],
+    "c": 0
+  },
+  {
+    "q": "Which one keeps your hands warm?",
+    "a": ["Shorts", "Gloves", "Cap", "Sneakers"],
+    "c": 1
+  },
+  {
+    "q": "Which one protects your neck in the cold?",
+    "a": ["Scarf", "Shorts", "Cap", "Sandals"],
+    "c": 0
+  },
+  {
+    "q": "Which one is for sunny days?",
+    "a": ["Beanie", "Coat", "Cap", "Gloves"],
+    "c": 2
+  },
+  {
+    "q": "Which one do we wear on hot days?",
+    "a": ["Coat", "Boots", "Tank top", "Scarf"],
+    "c": 2
+  },
+  {
+    "q": "Which one is used for running?",
+    "a": ["Sandals", "Sneakers", "Flip-flops", "Slippers"],
+    "c": 1
+  },
+  {
+    "q": "Which one is used at the beach?",
+    "a": ["Boots", "Flip-flops", "Coat", "Beanie"],
+    "c": 1
+  },
+  {
+    "q": "Which one do we use on our legs?",
+    "a": ["Gloves", "Jeans", "Scarf", "Cap"],
+    "c": 1
+  },
+  {
+    "q": "Which one is worn on the upper body?",
+    "a": ["T-shirt", "Sandals", "Shorts", "Sneakers"],
+    "c": 0
+  },
+  {
+    "q": "Which one keeps your head warm?",
+    "a": ["Beanie", "T-shirt", "Shorts", "Flip-flops"],
+    "c": 0
+  },
+  {
+    "q": "Which one is used for swimming?",
+    "a": ["Coat", "Sneakers", "Swimsuit", "Boots"],
+    "c": 2
+  },
+  {
+    "q": "Which one do we wear in winter?",
+    "a": ["Cap", "Shorts", "Coat", "Sandals"],
+    "c": 2
+  },
+  {
+    "q": "Which one is worn in the summer?",
+    "a": ["Beanie", "Sneakers", "Scarf", "T-shirt"],
+    "c": 3
+  },
+  {
+    "q": "Which one is used on rainy days?",
+    "a": ["Umbrella", "Flip-flops", "Tank top", "Cap"],
+    "c": 0
+  },
+  {
+    "q": "What do we wear to protect from the sun?",
+    "a": ["Coat", "Cap", "Gloves", "Boots"],
+    "c": 1
+  },
+  {
+    "q": "Which one keeps your feet warm?",
+    "a": ["Sandals", "Socks", "Shorts", "T-shirt"],
+    "c": 1
+  },
+
+  {
+    "q": "Qual parte do corpo usamos para ver?",
+    "a": ["Mãos", "Joelhos", "Barriga", "Olhos"],
+    "c": 3
+  },
+  {
+    "q": "Qual parte do corpo usamos para ouvir?",
+    "a": ["Dedos", "Cabelos", "Cotovelos", "Orelhas"],
+    "c": 3
+  },
+  {
+    "q": "Qual parte do corpo usamos para correr?",
+    "a": ["Nariz", "Ombros", "Braços", "Pernas"],
+    "c": 3
+  },
+  {
+    "q": "Qual parte do corpo usamos para sentir cheiros?",
+    "a": ["Pé", "Testa", "Orelha", "Nariz"],
+    "c": 3
+  },
+  {
+    "q": "Qual parte do corpo usamos para abraçar?",
+    "a": ["Língua", "Joelho", "Pé", "Braços"],
+    "c": 3
+  },
+  {
+    "q": "Quando a água esquenta e vira vapor, como chamamos esse processo?",
+    "a": ["Ventania", "Congelamento", "Respiração", "Evaporação"],
+    "c": 3
+  },
+  {
+    "q": "A água da chuva se acumula principalmente em quais lugares?",
+    "a": ["Florestas e montanhas", "Casas e prédios", "Roupas no varal", "Rios, lagos e oceanos"],
+    "c": 3
+  },
+  {
+    "q": "De onde a água do ciclo da água sobe quando evapora?",
+    "a": ["Do plástico", "Da areia da praia apenas", "Do ar condicionado", "Da água parada em poças, rios e mares"],
+    "c": 3
+  },
+  {
+    "q": "O que acontece quando chove muito e a água volta para o chão?",
+    "a": ["A água voa para longe", "A água some para sempre", "A água fica parada no céu", "A água entra no solo ou volta para rios e lagos"],
+    "c": 3
+  },
+  {
+    "q": "O que é responsável por aquecer a água para que ela evapore?",
+    "a": ["Os humanos", "A Lua", "Os animais", "O Sol"],
+    "c": 3
+  },
+  {
+    "q": "O lixo feito de comida, cascas e folhas é chamado de quê?",
+    "a": ["Plástico", "Metal", "Vidro", "Orgânico"],
+    "c": 3
+  },
+  {
+    "q": "Para onde deve ir o lixo reciclável?",
+    "a": ["Para qualquer lugar", "Para o quintal", "Misturado com lixo do banheiro", "Para o local correto de reciclagem"],
+    "c": 3
+  },
+  {
+    "q": "Qual desses materiais pode ser reciclado?",
+    "a": ["Restos de arroz", "Casca de banana", "Guardanapo sujo", "Garrafa plástica"],
+    "c": 3
+  },
+  {
+    "q": "Compostagem transforma restos de comida em quê?",
+    "a": ["Pedra", "Plástico", "Metal", "Adubo"],
+    "c": 3
+  },
+  {
+    "q": "O que podemos fazer para ajudar o planeta?",
+    "a": ["Jogar lixo na rua", "Misturar tudo no mesmo saco", "Queimar plástico", "Separar o lixo corretamente"],
+    "c": 3
+  },
+  {
+    "q": "Qual parte da planta fica na terra e absorve água e nutrientes?",
+    "a": ["Flor", "Fruto", "Tronco", "Raiz"],
+    "c": 3
+  },
+  {
+    "q": "Qual parte verde da planta produz alimento usando a luz do Sol?",
+    "a": ["Flor", "Semente", "Galho", "Folha"],
+    "c": 3
+  },
+  {
+    "q": "Em qual parte da planta encontramos as sementes?",
+    "a": ["Tronco", "Raiz", "Galho", "Fruto"],
+    "c": 3
+  },
+  {
+    "q": "O que o caule ajuda a planta a fazer?",
+    "a": ["Tapar a luz do Sol", "Jogar água fora", "Impedir a planta de crescer", "Ficar em pé e levar água até as folhas"],
+    "c": 3
+  },
+  {
+    "q": "As plantas precisam de luz, água e o quê para viver?",
+    "a": ["Televisão", "Perfume", "De música", "Ar"],
+    "c": 3
+  },
+
+  {
+    "q": "Quanto é 12 - 5?",
+    "a": ["5", "6", "7", "8"],
+    "c": 2
+  },
+  {
+    "q": "Quanto é 15 - 7?",
+    "a": ["7", "8", "9", "6"],
+    "c": 1
+  },
+  {
+    "q": "Quanto é 18 - 9?",
+    "a": ["7", "9", "8", "6"],
+    "c": 1
+  },
+  {
+    "q": "Quanto é 14 - 6?",
+    "a": ["6", "7", "8", "9"],
+    "c": 2
+  },
+  {
+    "q": "Quanto é 17 - 8?",
+    "a": ["8", "9", "7", "6"],
+    "c": 1
+  },
+  {
+    "q": "Quanto é 16 - 4?",
+    "a": ["10", "11", "12", "13"],
+    "c": 2
+  },
+  {
+    "q": "Quanto é 19 - 5?",
+    "a": ["13", "14", "15", "16"],
+    "c": 1
+  },
+  {
+    "q": "Quanto é 13 - 4?",
+    "a": ["7", "8", "9", "10"],
+    "c": 2
+  },
+  {
+    "q": "Quanto é 11 - 3?",
+    "a": ["6", "7", "8", "9"],
+    "c": 2
+  },
+  {
+    "q": "Quanto é 20 - 10?",
+    "a": ["7", "8", "9", "10"],
+    "c": 3
+  },
+  {
+    "q": "Quanto é 18 - 8?",
+    "a": ["9", "10", "11", "12"],
+    "c": 1
+  },
+  {
+    "q": "Quanto é 17 - 5?",
+    "a": ["10", "11", "12", "13"],
+    "c": 2
+  },
+  {
+    "q": "Quanto é 17 - 3?",
+    "a": ["10", "11", "12", "13"],
+    "c": 3
+  },
+  {
+    "q": "Quanto é 16 - 7?",
+    "a": ["8", "9", "10", "11"],
+    "c": 1
+  },
+  {
+    "q": "Quanto é 15 - 6?",
+    "a": ["8", "9", "10", "11"],
+    "c": 1
+  },
+  {
+    "q": "Quanto é 13 - 2?",
+    "a": ["10", "11", "12", "9"],
+    "c": 1
+  },
+  {
+    "q": "Quanto é 12 - 4?",
+    "a": ["6", "7", "8", "9"],
+    "c": 2
+  },
+  {
+    "q": "Quanto é 19 - 9?",
+    "a": ["9", "10", "11", "12"],
+    "c": 1
+  },
+  {
+    "q": "Quanto é 18 - 6?",
+    "a": ["11", "12", "13", "14"],
+    "c": 1
+  },
+  {
+    "q": "Quanto é 20 - 3?",
+    "a": ["14", "16", "17", "18"],
+    "c": 2
+  }
+
+]
+
